@@ -54,7 +54,7 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/toku.git
+   git clone https://github.com/ahmedelkady757/toku.git
    cd toku
    ```
 
