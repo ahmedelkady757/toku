@@ -22,23 +22,23 @@
 ## 📸 Screenshots
 
 ### Home Screen
-![Home Screen](screenshots/home_screen.png)
+![Home Screen](screenshots/home.png)
 *Main menu with four learning categories*
 
 ### Numbers Page
-![Numbers Page](screenshots/numbers_page.png)
+![Numbers Page](screenshots/numbers.png)
 *Learn Japanese numbers with visual and audio support*
 
 ### Family Members Page
-![Family Members Page](screenshots/family_page.png)
+![Family Members Page](screenshots/family_members.png)
 *Explore family relationship terms*
 
 ### Colors Page
-![Colors Page](screenshots/colors_page.png)
+![Colors Page](screenshots/colors.png)
 *Master color names in Japanese*
 
 ### Phrases Page
-![Phrases Page](screenshots/phrases_page.png)
+![Phrases Page](screenshots/phrases.png)
 *Learn common Japanese phrases for daily conversations*
 
 ## 🚀 Getting Started
